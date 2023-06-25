@@ -2,7 +2,7 @@
 
 ## `POST auth/registration`
 
-## Description:
+### Description:
 This endpoint is used for user registration. The user needs to provide a unique username and a password for creating an account.
 
 ### Request:
