@@ -1,5 +1,3 @@
-# User
-
 ## `POST auth/registration`
 
 ### Description:
