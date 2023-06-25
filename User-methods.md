@@ -12,6 +12,7 @@ The request should be a JSON object containing the following fields:
 - `username` (string, required): The user's desired username.
 - `password` (string, required): The user's desired password.
 
+Example:
 ```json
 {
   "username": "example_user",
@@ -26,6 +27,7 @@ If the registration is successful, the server will return a JSON object with the
 - `message` (string): A success message indicating that the registration was successful.
 - `isSuccess` (boolean): A boolean value indicating whether the registration was successful or not.
 
+Example:
 ```json
 {
     "message": "User registered successfully",
@@ -70,6 +72,4 @@ Example:
     "message": "Login successful",
     "isSuccess": true
 }
-``` 
-
-If the login fails due to incorrect credentials or other errors, the server will return a JSON object with an appropriate error message and `isSuccess` set to `false`.
+```
