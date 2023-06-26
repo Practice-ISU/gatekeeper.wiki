@@ -71,3 +71,40 @@ Example:
     "isSuccess": true
 }
 ```
+
+***
+
+## `POST auth/verify`
+
+### Description:
+This endpoint is used for verifying user tokens.
+
+### Request:
+
+The request should be a JSON object containing the following fields:
+
+- token (string, required): The user's token to be verified.
+
+Example:
+```json
+{
+  "token": "example_token"
+}
+```
+
+### Response:
+
+If the verification is successful, the server will return a JSON object with the following fields:
+
+token (null): A null value indicating that the token was successfully verified.
+- message (string): A success message indicating that the verification was successful.
+- isSuccess (boolean): A boolean value indicating whether the verification was successful or not.
+
+Example:
+```json
+{
+    "token": null,
+    "message": "Verification is successful",
+    "isSuccess": true
+}
+```
