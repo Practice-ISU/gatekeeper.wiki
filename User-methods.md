@@ -22,12 +22,14 @@ Example:
 
 If the registration is successful, the server will return a JSON object with the following fields:
 
+- `token` (string): A token that the user can use to authenticate and access protected resources.
 - `message` (string): A success message indicating that the registration was successful.
 - `isSuccess` (boolean): A boolean value indicating whether the registration was successful or not.
 
 Example:
 ```json
 {
+    "token" : "example_token",
     "message": "User registered successfully",
     "isSuccess": true
 }
